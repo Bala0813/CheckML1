@@ -1,0 +1,26 @@
+order_id,order_date,customer_name,customer_region,product_category,product_name,unit_price,quantity,discount_percentage,shipping_type,payment_method,customer_rating,return_status
+ORD-P0001,2025-01-05,Oliver Adams,South,Electronics,USB-C Charger,85.59,4,25,Standard,Cash on Delivery,3,Yes
+ORD-P0002,2025-01-06,Sophia Turner,Central,Electronics,Bluetooth Speaker,66.25,4,10,Express,Credit Card,3,Yes
+ORD-P0003,2025-01-07,Liam Bennett,West,Beauty & Personal Care,Lip Balm,50.4,3,20,Standard,Net Banking,5,Yes
+ORD-P0004,2025-01-08,Emma Collins,Central,Clothing,Leather Belt,12.2,1,10,Standard,Debit Card,2,No
+ORD-P0005,2025-01-09,Noah Richardson,Central,Clothing,Running Shoes,66.56,5,25,Standard,Credit Card,1,Yes
+ORD-P0006,2025-01-10,Ava Mitchell,South,Sports & Outdoors,Tennis Racket,46.77,4,0,Express,Credit Card,2,No
+ORD-P0007,2025-01-11,Ethan Cooper,Central,Toys & Games,Board Game,20.5,4,10,Standard,Cash on Delivery,4,Yes
+ORD-P0008,2025-01-12,Isabella Ward,North,Books,Business Strategy,9.26,4,10,Same Day,Net Banking,2,No
+ORD-P0009,2025-01-13,Mason Brooks,West,Home & Kitchen,Coffee Maker,94.22,2,25,Same Day,Cash on Delivery,2,No
+ORD-P0010,2025-01-14,Mia Foster,North,Clothing,Denim Jeans,10.48,1,5,Express,Debit Card,2,No
+ORD-P0011,2025-01-15,Lucas Gray,South,Grocery,Mixed Nuts,19.94,5,10,Express,Debit Card,3,Yes
+ORD-P0012,2025-01-16,Charlotte Hayes,East,Home & Kitchen,Air Fryer,73.98,1,20,Express,Credit Card,5,Yes
+ORD-P0013,2025-01-17,Logan Russell,East,Grocery,Mixed Nuts,11.3,4,15,Express,Net Banking,4,No
+ORD-P0014,2025-01-18,Amelia Powell,East,Toys & Games,Science Kit,28.75,1,5,Standard,UPI,4,No
+ORD-P0015,2025-01-19,Aiden Butler,South,Books,Fiction Novel,33.08,2,25,Same Day,UPI,1,No
+ORD-P0016,2025-01-20,Harper Barnes,South,Electronics,Laptop Stand,56.52,4,10,Express,Credit Card,4,No
+ORD-P0017,2025-01-21,Elijah Fisher,East,Home & Kitchen,Blender,92.84,5,10,Same Day,UPI,4,Yes
+ORD-P0018,2025-01-22,Evelyn Howard,East,Sports & Outdoors,Hiking Backpack,44.09,3,15,Same Day,Cash on Delivery,2,No
+ORD-P0019,2025-01-23,Jackson Wells,West,Beauty & Personal Care,Eye Cream,10.15,5,25,Same Day,Net Banking,2,No
+ORD-P0020,2025-01-24,Abigail Perry,East,Grocery,Mixed Nuts,20.89,3,0,Same Day,UPI,3,Yes
+ORD-P0021,2025-01-25,Sebastian Long,South,Beauty & Personal Care,Hair Dryer,16.64,4,25,Same Day,Debit Card,4,No
+ORD-P0022,2025-01-26,Ella Patterson,West,Books,Python Programming,22.97,1,20,Same Day,Debit Card,1,No
+ORD-P0023,2025-01-27,Caleb Hughes,South,Toys & Games,Science Kit,20.28,4,5,Express,Net Banking,4,No
+ORD-P0024,2025-01-28,Scarlett Jenkins,South,Electronics,Wireless Headphones,100.69,1,10,Standard,Cash on Delivery,1,Yes
+ORD-P0025,2025-01-29,Henry Wood,West,Sports & Outdoors,Camping Tent,63.82,3,20,Same Day,Cash on Delivery,5,No
